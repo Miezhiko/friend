@@ -1,0 +1,27 @@
+cabal-version: 3.0
+name: friend
+version: 0.1.0.0
+build-type: Simple
+synopsis: Terminal chat for OpenAI-compatible servers
+
+executable friend
+  main-is: Main.hs
+  hs-source-dirs: src
+  other-modules: Friend.API, Friend.Config, Friend.HTTP, Friend.Render, Friend.Web
+  default-language: Haskell2010
+  default-extensions: LambdaCase, OverloadedStrings, ScopedTypeVariables, UnicodeSyntax
+  ghc-options: -Wall -threaded
+  build-depends:
+      aeson >= 2
+    , async
+    , base >= 4.21 && < 5
+    , bytestring
+    , directory
+    , filepath
+    , haskeline
+    , network
+    , network-uri
+    , optparse-applicative
+    , process
+    , text
+    , time
